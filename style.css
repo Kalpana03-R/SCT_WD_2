@@ -1,0 +1,112 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#1e293b);
+    height:100vh;
+}
+
+/* Navbar */
+.navbar{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:15px;
+    text-align:center;
+    background:#020617;
+    color:white;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* Center Calculator */
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* Calculator Box */
+.calculator{
+    background:#1e293b;
+    padding:20px;
+    border-radius:20px;
+    width:300px;
+    box-shadow:0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Display */
+#display{
+    width:100%;
+    height:50px;
+    margin-bottom:15px;
+    font-size:22px;
+    text-align:right;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#020617;
+    color:#38bdf8;
+}
+
+/* Buttons */
+.buttons{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+}
+
+button{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+    cursor:pointer;
+    background:#e5e7eb;
+}
+
+button:hover{
+    background:#c7d2fe;
+}
+
+/* Operator Buttons */
+.operator{
+    background:#2563eb;
+    color:white;
+}
+
+.operator:hover{
+    background:#1d4ed8;
+}
+
+/* Equal Button */
+.equal{
+    grid-row:span 2;
+    background:#22c55e;
+    color:white;
+    font-size:20px;
+}
+
+.equal:hover{
+    background:#16a34a;
+}
+
+/* Zero Button */
+.zero{
+    grid-column:span 2;
+}
+
+/* Danger Buttons */
+.danger{
+    background:#ef4444;
+    color:white;
+}
+
+.danger:hover{
+    background:#dc2626;
+}
